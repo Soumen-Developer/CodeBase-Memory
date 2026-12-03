@@ -2,15 +2,15 @@
   "name": "codebase-memory-mcp",
   "version": "0.13.0",
   "description": "Fast code intelligence for AI coding agents — installs a verified native runtime set",
-  "mcpName": "io.github.DeusData/codebase-memory-mcp",
+  "mcpName": "io.github.Soumen-Developer/CodeBase-Memory",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DeusData/codebase-memory-mcp.git"
+    "url": "git+https://github.com/Soumen-Developer/CodeBase-Memory.git"
   },
-  "homepage": "https://github.com/DeusData/codebase-memory-mcp",
+  "homepage": "https://github.com/Soumen-Developer/CodeBase-Memory",
   "bugs": {
-    "url": "https://github.com/DeusData/codebase-memory-mcp/issues"
+    "url": "https://github.com/Soumen-Developer/CodeBase-Memory/issues"
   },
   "keywords": [
     "mcp",
