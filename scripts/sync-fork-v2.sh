@@ -28,12 +28,14 @@ git fetch "$UPSTREAM" --prune
 git fetch "$ORIGIN" --prune
 
 # 3. Identify the local branding commits (in order from oldest to newest)
-# These are the 4 personal branding commits on top of the last synced upstream (oldest -> newest)
+# These are the personal branding commits on top of the last synced upstream (oldest -> newest).
+# NOTE: keep these in sync with `git log upstream/main..main` (oldest first).
 LOCAL_COMMITS=(
-    "04f74391"  # fix the ui
-    "9ce27c3a"  # docker fixes
-    "1b864fae"  # fix fo rth codebase and the docker compose have been added
-    "23b3cdc0"  # chore: restore local customizations after upstream sync (resolved conflicts)
+    "b6a88a2f"  # fix the ui
+    "db53bd6c"  # docker fixes
+    "2ee3b81b"  # fix fo rth codebase and the docker compose have been added
+    "435d61c5"  # chore: restore local customizations after upstream sync (resolved conflicts)
+    "4a2ae0ac"  # chore: rebrand to Soumen-Developer/CodeBase-Memory fork
 )
 
 UPSTREAM_HEAD=$(git rev-parse "$UPSTREAM/$MAIN_BRANCH")
